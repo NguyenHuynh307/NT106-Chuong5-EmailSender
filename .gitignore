@@ -1,0 +1,17 @@
+## Visual Studio / .NET
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.DotSettings.user
+TestResults/
+publish/
+
+## Secrets / Local config
+.env
+*.local.json
+appsettings.Development.json
+smtp-log-*.txt
